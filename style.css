@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0%;
+    text-align: center;
+    background-color:blanchedalmond;
+    cursor: pointer;
+    
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1{
+    background-color: aquamarine;
+    color: chocolate;
+    font-size: x-large;
+    height: 5rem;
+    line-height: 5rem;
+}
+.choice{
+    height: 200px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    border-radius: 75%;
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    margin-top: 5%;
+}
+
+.choice:hover{
+    opacity: 0.7;
+}
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    gap: 3rem;
+    font-size: 1.5rem;
+}
+
+#user-score, #comp-score{
+    font-size: 2rem;
+}
+
+.msg{
+    background-color: rgb(145, 255, 218);
+    color: rgb(10, 10, 10);
+    height: 3rem;
+    line-height: 5rem;
+    display: inline;
+    margin-top: 10%;
+    padding: 1rem;
+    border-radius: 1rem;
+    font-weight: bolder;
+}
+
+/* Big Emoji Popup */
+#big-emoji {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    font-size: 200px;
+    opacity: 0;
+    z-index: 1000;
+    pointer-events: none;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Burst particle emojis */
+.burst-emoji {
+    position: fixed;
+    font-size: 50px;
+    pointer-events: none;
+    z-index: 999;
+    animation: burst 800ms forwards;
+}
+
+@keyframes burst {
+    from {
+        opacity: 1;
+        transform: translate(0,0) scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: translate(var(--x), var(--y)) scale(0.5);
+    }
+}
